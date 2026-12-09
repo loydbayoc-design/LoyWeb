@@ -426,6 +426,27 @@ tr:nth-child(even) td {
     margin-bottom: 0.65rem;
 }
 
+.project-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin-bottom: 0.85rem;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    object-fit: cover;
+    object-position: top;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 0.25rem;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.project-link:hover {
+    text-decoration: underline;
+}
+
 #links ul {
     list-style: none;
     display: grid;
